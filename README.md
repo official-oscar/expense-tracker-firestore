@@ -20,7 +20,7 @@ The software is called **Benin Eats**. It helps a user track daily spending in B
 
 My purpose for writing this software was to move from local storage to cloud storage, and to learn how to model related data in a NoSQL database and keep credentials secure while working with GitHub.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/qNGqSJB8gb8)
 
 # Cloud Database
 
